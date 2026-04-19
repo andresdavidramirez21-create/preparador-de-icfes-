@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>PREPARADOR ICFES PRO</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#38bdf8">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+  <!-- FUENTE -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- TU CSS -->
+  <link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+  <h2>PREPARADOR ICFES PRO</h2>
+
+  <button id="btnInicio" onclick="irSeccion('inicio')">🏠 Inicio</button>
+  <button id="btnPruebas" onclick="irSeccion('pruebas')">📝 Pruebas</button>
+  <button id="btnMaterias" onclick="irSeccion('materias')">📚 Materias</button>
+  <button id="btnPuntajes" onclick="irSeccion('puntajes')">📊 Puntajes</button>
+
+</div>
+
+<div class="contenido" id="app">
+</div>
+
+<script src="banco.js"></script>
+<script src="app.js"></script>
+<script>
+if("serviceWorker" in navigator){
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+</body>
+
+</html>

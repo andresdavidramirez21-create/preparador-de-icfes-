@@ -1,0 +1,230 @@
+/* ===== BASE ===== */
+body{
+  margin:0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  display:flex;
+  background:#0f172a; /* azul oscuro elegante */
+  color:#e5e7eb;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+  width:240px;
+  height:100vh;
+  background:#020617;
+  border-right:1px solid #1e293b;
+  padding:20px;
+}
+
+.sidebar h2{
+  text-align:center;
+  margin-bottom:30px;
+  color:#38bdf8;
+}
+
+.sidebar button{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:none;
+  border-radius:10px;
+  background:#0f172a;
+  color:#cbd5f5;
+  cursor:pointer;
+  transition:0.2s;
+  text-align:left;
+}
+
+.sidebar button:hover{
+  background:#1e293b;
+  color:white;
+}
+
+/* ===== CONTENIDO ===== */
+.contenido{
+  flex:1;
+  padding:40px;
+}
+
+/* ===== TARJETAS ===== */
+.card{
+  background:#020617;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+  max-width:700px;
+  margin:auto;
+  text-align:center;
+}
+
+/* ===== PREGUNTAS ===== */
+.card p{
+  font-size:18px;
+  margin:20px 0;
+}
+
+/* ===== BOTONES ===== */
+.card button{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:none;
+  border-radius:10px;
+  background:#1e293b;
+  color:white;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.card button:hover{
+  background:#38bdf8;
+  color:#020617;
+}
+
+/* ===== BOTÓN ATRÁS ===== */
+.atras{
+  background:#334155 !important;
+}
+
+.atras:hover{
+  background:#64748b !important;
+}
+/* ===== ANIMACIÓN ===== */
+.fade{
+  animation:fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* ===== TITULOS ===== */
+.titulo{
+  font-size:38px;
+  margin-bottom:10px;
+}
+
+.subtitulo{
+  color:#94a3b8;
+  margin-bottom:25px;
+}
+
+/* ===== STATS ===== */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:15px;
+  margin-top:20px;
+}
+
+.stat{
+  background:#020617;
+  padding:15px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.stat:hover{
+  transform:scale(1.05);
+  background:#1e293b;
+}
+
+.stat h3{
+  font-size:22px;
+  color:#38bdf8;
+}
+
+.promedio{
+  margin-top:25px;
+  font-size:24px;
+  color:#22c55e;
+}
+/* ===== SIDEBAR ===== */
+.sidebar{
+  width:240px;
+  height:100vh;
+  background:#020617;
+  padding:20px;
+  border-right:1px solid #1e293b;
+}
+
+.sidebar h2{
+  text-align:center;
+  color:#38bdf8;
+  margin-bottom:30px;
+}
+
+/* BOTONES */
+/* BOTONES SIDEBAR MEJORADOS */
+.sidebar button{
+  width:100%;
+  padding:14px;
+  margin:10px 0;
+  border:none;
+  border-radius:12px;
+  background:#0f172a;
+  color:#cbd5f5;
+  cursor:pointer;
+
+  /* CAMBIOS IMPORTANTES */
+  text-align:center;          /* centrar texto */
+  font-size:16px;             /* letra más grande */
+  font-weight:500;
+
+  transition:all 0.3s ease;
+}
+
+/* HOVER */
+.sidebar button:hover{
+  background:#1e293b;
+  transform:translateX(5px);
+}
+
+/* ACTIVO */
+.sidebar button.activo{
+  background:#38bdf8;
+  color:#020617;
+  font-weight:bold;
+}
+
+/* ANIMACIÓN CONTENIDO */
+.contenido{
+  animation:fade 0.5s ease;
+}
+
+@keyframes fade{
+  from{opacity:0; transform:translateY(10px);}
+  to{opacity:1; transform:translateY(0);}
+}
+/* BOTONES DE CONTENIDO (Materias, etc.) */
+.card button{
+  width:80%;              /* no tan pegado a los lados */
+  margin:12px auto;       /* centrado horizontal */
+  display:block;
+
+  padding:16px;
+  border-radius:14px;
+
+  font-size:18px;         /* letra más grande */
+  font-weight:600;
+
+  text-align:center;
+
+  background:#1e293b;
+  color:white;
+
+  transition:0.3s;
+}
+.card{
+  text-align:center; /* centra el título también */
+}
+.card button:hover{
+  background:#38bdf8;
+  color:#020617;
+  transform:scale(1.05);
+}
+.card{
+  max-width:700px;
+  margin:auto;
+}
