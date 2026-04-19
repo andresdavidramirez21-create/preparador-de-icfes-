@@ -1,4 +1,5 @@
 /* ===== VARIABLES ===== */
+let seleccionActual = null;
 let preguntas = [];
 let actual = 0;
 let puntaje = 0;
