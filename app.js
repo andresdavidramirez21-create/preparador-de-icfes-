@@ -133,7 +133,8 @@ function quiz(){
 
   let ops = "";
   p.o.forEach((op,i)=>{
-    ops += `<button onclick="responder(${i})">${op}</button>`;
+    let seleccionado = (seleccionActual === i) ? "style='background:#38bdf8'" : "";
+    ops += `<button ${seleccionado} onclick="seleccionar(${i})">${op}</button>`;
   });
 
   document.getElementById("app").innerHTML = `
@@ -145,6 +146,10 @@ function quiz(){
       ${graf}
 
       ${ops}
+
+      <button onclick="confirmar()" ${seleccionActual===null?"disabled":""}>
+        Confirmar respuesta
+      </button>
 
       <button class="atras" onclick="atras()">⬅ Atrás</button>
     </div>
@@ -164,6 +169,7 @@ function quiz(){
   }
 }
 /* ===== RESPONDER ===== */
+
 function responder(i){
   let p = preguntas[actual];
 
@@ -176,12 +182,13 @@ function responder(i){
 
   localStorage.setItem("stats", JSON.stringify(stats));
 
+  seleccionActual = null; 
+
   actual++;
 
   if(actual < preguntas.length) quiz();
   else resultado();
 }
-
 /* ===== RESULTADO ===== */
 function porcentaje(m){
   let s = stats[m];
@@ -343,5 +350,20 @@ function irSeccion(seccion){
     verPuntajes();
   }
 }
+function seleccionar(i){
+  seleccionActual = i;
+  quiz();
+}
+
+function confirmar(){
+  if(seleccionActual === null){
+    alert("Selecciona una respuesta");
+    return;
+  }
+
+  responder(seleccionActual);
+  seleccionActual = null;
+}
+
 /* ===== ARRANQUE ===== */
 irSeccion("inicio");
